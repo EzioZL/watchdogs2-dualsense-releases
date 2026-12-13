@@ -1,8 +1,8 @@
 # 看门狗 2 × DualSense
 
-**普通 PS5 手柄（DS5）USB 有线使用指南** · Windows x64 · 非官方测试版 v0.2.0-beta.1
+**普通 PS5 手柄（DS5）USB 有线使用指南** · Windows x64 · 非官方测试版 v0.2.0-beta.2
 
-[下载 WD2-DualSense.exe（72.2 MB）](https://github.com/EzioZL/watchdogs2-dualsense-releases/releases/download/v0.2.0-beta.1/WD2-DualSense.exe) · [SHA-256 校验文件](https://github.com/EzioZL/watchdogs2-dualsense-releases/releases/download/v0.2.0-beta.1/SHA256SUMS.txt) · [版本说明](https://github.com/EzioZL/watchdogs2-dualsense-releases/releases/tag/v0.2.0-beta.1)
+[下载 WD2-DualSense.exe（72.2 MB）](https://github.com/EzioZL/watchdogs2-dualsense-releases/releases/download/v0.2.0-beta.2/WD2-DualSense.exe) · [SHA-256 校验文件](https://github.com/EzioZL/watchdogs2-dualsense-releases/releases/download/v0.2.0-beta.2/SHA256SUMS.txt) · [版本说明](https://github.com/EzioZL/watchdogs2-dualsense-releases/releases/tag/v0.2.0-beta.2)
 
 想体验自适应扳机、跑酷震动和黑入反馈，先完成 **第 1、2 节**。想让跳跃者嘲讽、警察电台和召唤帮派的游戏原声从手柄小喇叭播放，再做 **第 3 节**。普通立体声音箱或耳机也可以用，无需购买实体 5.1 音响。
 
@@ -12,11 +12,21 @@
 
 登录 GitHub 后选择中文模板。反馈会公开显示，建议只粘贴复现时段的相关日志，先遮盖用户名、个人路径与设备标识。请勿上传完整配置或未检查的日志。
 
+## beta.2 更新
+
+- 控制台采用深色玻璃面板，重绘手柄和按键，L2、R2 行程改为连续显示。
+- 手感设置使用圆角滑杆和分组按钮，驾驶预设与模式测试分区显示。诊断页沿用相同样式。
+- 本次更新聚焦界面。驾驶、跑酷、黑入、5.1 分流逻辑和默认参数沿用 beta.1。
+
+**从 beta.1 升级**　先退出游戏和旧版程序，再换用新版 EXE。沿用原有设置和驱动，无需重新配置已正常工作的音频路由。[回退到 beta.1](https://github.com/EzioZL/watchdogs2-dualsense-releases/releases/tag/v0.2.0-beta.1)
+
+已通过 168 项回放测试、窗口启动和本机 5.1 格式检查。新版仍待游戏内完整复测。
+
 ## 1. 下载和安装
 
 | 下载项 | 谁需要 | 官方链接 |
 | --- | --- | --- |
-| WD2 DualSense | 所有玩家 | [单文件 EXE](https://github.com/EzioZL/watchdogs2-dualsense-releases/releases/download/v0.2.0-beta.1/WD2-DualSense.exe) |
+| WD2 DualSense | 所有玩家 | [单文件 EXE](https://github.com/EzioZL/watchdogs2-dualsense-releases/releases/download/v0.2.0-beta.2/WD2-DualSense.exe) |
 | ViGEmBus 1.22.0 | 默认虚拟手柄需要，已经正常工作可跳过 | [安装程序 EXE](https://github.com/nefarius/ViGEmBus/releases/download/v1.22.0/ViGEmBus_1.22.0_x64_x86_arm64.exe) · [作者发布页](https://github.com/nefarius/ViGEmBus/releases/tag/v1.22.0) |
 | VB-Audio VB-CABLE Pack46 | 只在配置游戏原声分流时需要 | [Windows 驱动 ZIP](https://download.vb-audio.com/Download_CABLE/VBCABLE_Driver_Pack46.zip) · [厂商官网](https://vb-audio.com/Cable/) |
 
