@@ -8,6 +8,10 @@
 
 > **游戏突然无声？** 保持游戏运行，打开 Windows 音量合成器，把 **WatchDogs2** 的输出设备改回「默认」，确认系统默认是平时的音箱或耳机，保存进度后重启游戏。
 
+**[提交问题或建议](https://github.com/EzioZL/watchdogs2-dualsense-releases/issues/new/choose)** · [查看已有反馈](https://github.com/EzioZL/watchdogs2-dualsense-releases/issues)
+
+登录 GitHub 后选择中文模板。反馈会公开显示，建议只粘贴复现时段的相关日志，先遮盖用户名、个人路径与设备标识。请勿上传完整配置或未检查的日志。
+
 ## 1. 下载和安装
 
 | 下载项 | 谁需要 | 官方链接 |
